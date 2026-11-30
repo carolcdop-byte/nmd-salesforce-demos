@@ -1,4 +1,4 @@
-# Demo 4 — NMD Clinic: visita médica y compliance
+# Demo 6 — NMD Clinic: visita médica y compliance
 
 > Proyecto de portfolio. No More Drama (NMD) es una marca ficticia y todos los datos de demo (centros, profesionales, colegiados) son inventados.
 

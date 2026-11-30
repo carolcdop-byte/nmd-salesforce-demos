@@ -67,17 +67,7 @@ sf apex run --file data/nmd-ventas-cleanup.apex --target-org nmd-dev # borra eso
 
 Ejecuta `nmd-ventas-demo.apex` con la usuaria jefa de ventas: es la Manager del comercial y recibe la aprobación pendiente.
 
-## Demo 4: NMD Clinic (visita médica y compliance)
-
-```bash
-sf apex run --file data/nmd-delegada.apex --target-org nmd-dev       # Delegada NMD Clinic (licencia Platform), roles y permission sets
-sf apex run --file data/nmd-clinic-demo.apex --target-org nmd-dev    # 2 kits, 5 HCO, 12 HCP, 21 visitas y 11 muestras (51 registros)
-sf apex run --file data/nmd-clinic-cleanup.apex --target-org nmd-dev # borra HCO, HCP, visitas y muestras (mantiene kits y delegada)
-```
-
-Ejecuta los scripts con la usuaria jefa de compliance y ventas: el script de la delegada le asigna su rol, y así ve todas las visitas (que son privadas). Detalle en `docs/demo-4-nmd-clinic/README.md`.
-
-## Demo 5: NMD Beverage (portal y club Drama Points)
+## Demo 4: NMD Beverage (portal y club Drama Points)
 
 ```bash
 sf apex run --file data/nmd-beverage-demo.apex --target-org nmd-dev      # socios del club (Marta y Andrés), 6 pedidos de botellas y puntos
@@ -86,6 +76,16 @@ sf apex run --file data/nmd-beverage-cleanup.apex --target-org nmd-dev   # borra
 ```
 
 Los usuarios de portal no se pueden borrar: desactívalos en Setup si hace falta. Detalle en `docs/demo-5-nmd-beverage/README.md`.
+
+## Demo 6: NMD Clinic (visita médica y compliance)
+
+```bash
+sf apex run --file data/nmd-delegada.apex --target-org nmd-dev       # Delegada NMD Clinic (licencia Platform), roles y permission sets
+sf apex run --file data/nmd-clinic-demo.apex --target-org nmd-dev    # 2 kits, 5 HCO, 12 HCP, 21 visitas y 11 muestras (51 registros)
+sf apex run --file data/nmd-clinic-cleanup.apex --target-org nmd-dev # borra HCO, HCP, visitas y muestras (mantiene kits y delegada)
+```
+
+Ejecuta los scripts con la usuaria jefa de compliance y ventas: el script de la delegada le asigna su rol, y así ve todas las visitas (que son privadas). Detalle en `docs/demo-4-nmd-clinic/README.md`.
 
 ## Notas
 

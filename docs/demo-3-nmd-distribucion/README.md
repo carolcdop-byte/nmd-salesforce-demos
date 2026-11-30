@@ -37,7 +37,7 @@ flowchart LR
 | Templado | 30–99 cajas/mes |
 | Frío | menos de 30 o sin volumen |
 
-Los leads con origen **Club Drama Points** (consumidores que se apuntan al club en el portal de la Demo 5) no se puntúan: no son negocios.
+Los leads con origen **Club Drama Points** (consumidores que se apuntan al club en el portal de la Demo 4) no se puntúan: no son negocios.
 
 Al convertir, el **Tipo de negocio** pasa a la cuenta (mapeo de campos de conversión, `LeadConvertSettings`).
 
