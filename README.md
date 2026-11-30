@@ -1,6 +1,6 @@
 # NMD Salesforce Demos
 
-Portfolio de **Carol de Oliveira** (Salesforce Functional Lead · Business Analyst & Product Owner): seis demos. Las cinco demos NMD están
+Portfolio de **Carol de Oliveira** (Business Analyst & Product Owner · Salesforce Functional Lead): seis demos. Las cinco demos NMD están
 construidas en una Developer Edition con Salesforce DX, Git y Claude Code, con la marca **No More Drama (NMD)**; la
 demo 5, Org Detox Scan, es mi producto propio.
 
